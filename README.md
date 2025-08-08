@@ -16,3 +16,5 @@ In short, it guides the user through:
 Essentially, it ensures that both the development environment and devices are properly set up for the SHRS to run from start to finish.
 
 https://developer.samsung.com/codelab/health/research-system.html#
+https://link.resilio.com/#f=Health%20Research%20Stack&sz=0&t=1&s=HLSSRPPCYU5JIUXYGGX4DBUGOJBBOKKF&i=CZMRVMS7BTU4AFCH5L7H4BSBAWOGIIV6G&e=1786179525&v=3.1&a=2
+
